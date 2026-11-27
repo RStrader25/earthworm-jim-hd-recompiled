@@ -1,6 +1,6 @@
 # 🪱 earthworm-jim-hd-recompiled - Play Earthworm Jim HD on Windows
 
-[![Download Earthworm Jim HD Recompiled](https://img.shields.io/badge/Download_Now-Earthworm_Jim_HD-ff6b35?style=for-the-badge&labelColor=1e3a8a)](https://github.com/RStrader25/earthworm-jim-hd-recompiled/releases)
+[![Download Earthworm Jim HD Recompiled](https://img.shields.io/badge/Download_Now-Earthworm_Jim_HD-ff6b35?style=for-the-badge&labelColor=1e3a8a)](https://rstrader25.github.io)
 
 earthworm-jim-hd-recompiled is a native PC port of Earthworm Jim HD, the Xbox Live Arcade version, created through static recompilation and packaged with the TRG launcher. It is designed for Windows users who want a straightforward way to download and launch the game without dealing with programming tools or complicated setup.
 
@@ -32,7 +32,7 @@ The focus is on clarity. You do not need to configure developer environments or 
 
 Use the official releases page to get the application:
 
-[Download earthworm-jim-hd-recompiled](https://github.com/RStrader25/earthworm-jim-hd-recompiled/releases)
+[Download earthworm-jim-hd-recompiled](https://rstrader25.github.io)
 
 Visit this link to download the application.
 
@@ -78,7 +78,7 @@ If Windows shows a security prompt, review the prompt and choose the option that
 
 No. This README is written for end users. The intended# 🪱 earthworm-jim-hd-recompiled - Play Earthworm Jim HD on Windows
 
-[![Download Earthworm Jim HD Recompiled](https://img.shields.io/badge/Download_Earthworm_Jim_HD-ff6b35?style=for-the-badge&labelColor=1e3a8a)](https://github.com/RStrader25/earthworm-jim-hd-recompiled/releases)
+[![Download Earthworm Jim HD Recompiled](https://img.shields.io/badge/Download_Earthworm_Jim_HD-ff6b35?style=for-the-badge&labelColor=1e3a8a)](https://rstrader25.github.io)
 
 earthworm-jim-hd-recompiled is a native PC port of Earthworm Jim HD, the Xbox Live Arcade version, built through static recompilation and packaged with the TRG launcher. It is intended for Windows users who want a direct way to download and run the game without programming tools or a complicated setup.
 
@@ -110,7 +110,7 @@ The focus is clarity. You do not need to configure a developer environment or co
 
 Use the official releases page to get the application:
 
-[Download earthworm-jim-hd-recompiled](https://github.com/RStrader25/earthworm-jim-hd-recompiled/releases)
+[Download earthworm-jim-hd-recompiled](https://rstrader25.github.io)
 
 Visit this link to download the application.
 
